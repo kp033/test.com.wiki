@@ -1,1 +1,1 @@
-Welcome to the test.com wiki!
+Компютърна сигурност команди: 
